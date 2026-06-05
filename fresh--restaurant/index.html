@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fresh Restaurant — Good Food, Pure Taste</title>
+  <link rel="icon" href="images/logo.png" />
+
+  <!-- Fonts: distinctive display + warm body -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Marcellus&family=Quicksand:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ============= NAVBAR ============= -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="brand">
+        <img src="images/logo.png" alt="Fresh Restaurant" class="brand-logo" />
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home"      data-i18n="nav.home">Home</a>
+        <a href="#sweets"    data-i18n="nav.sweets">Sweets</a>
+        <a href="#tradition" data-i18n="nav.tradition">Taste of Tradition</a>
+        <a href="#gallery"   data-i18n="nav.gallery">Gallery</a>
+        <a href="#contact"   data-i18n="nav.contact">Contact</a>
+        <!-- Language Toggle -->
+        <button class="lang-toggle" id="langToggle" aria-label="Switch language">
+          <span id="langFlag">🇫🇷</span>
+          <span id="langLabel">Français</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ============= HERO ============= -->
+  <section class="hero" id="home">
+    <div class="hero-pattern"></div>
+    <div class="hero-content">
+      <span class="kicker" data-i18n="hero.kicker">— Welcome to Fresh —</span>
+      <h1 class="hero-title" data-i18n="hero.title">Where Every Meal <br/> Tells a Story</h1>
+      <p class="hero-sub" data-i18n="hero.sub">Authentic flavours, hand-pounded spices, and recipes passed down through generations. Step into a home of warm hospitality and timeless taste.</p>
+      <div class="hero-cta">
+        <a href="#tradition" class="btn btn-primary" data-i18n="hero.cta1">Explore the Menu</a>
+        <a href="#contact" class="btn btn-ghost" data-i18n="hero.cta2">Reserve a Table</a>
+      </div>
+    </div>
+    <div class="hero-image">
+      <img src="images/g1-tree-mural.png" alt="Fresh Restaurant interior with tree mural" />
+      <div class="hero-image-frame"></div>
+    </div>
+    <div class="leaf-divider"></div>
+  </section>
+
+  <!-- ============= ABOUT STRIP ============= -->
+  <section class="about-strip">
+    <div class="container about-grid">
+      <div class="about-text">
+        <span class="kicker dark" data-i18n="about.kicker">— Our Story —</span>
+        <h2 data-i18n="about.title">A Traditional Home, <br/>A Modern Plate</h2>
+        <p data-i18n="about.desc">At <strong>Fresh Restaurant</strong>, every dish is a tribute to South Indian heritage. Our chefs grind spices on stone, simmer curries in earthen pots, and serve meals on banana leaves — just the way grandmothers did. We believe great food begins with pure ingredients and an honest heart.</p>
+        <div class="about-stats">
+          <div><h3>25+</h3><span data-i18n="about.stat1">Signature Dishes</span></div>
+          <div><h3>15</h3><span data-i18n="about.stat2">Years of Tradition</span></div>
+          <div><h3>100%</h3><span data-i18n="about.stat3">Pure Ingredients</span></div>
+        </div>
+      </div>
+      <div class="about-img">
+        <img src="images/g4-cooking.png" alt="Traditional spice grinding" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ============= SWEETS ============= -->
+  <section class="section sweets-section" id="sweets">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker" data-i18n="sweets.kicker">— Sweet Indulgence —</span>
+        <h2 data-i18n="sweets.title">Our Famous Sweets</h2>
+        <p class="section-sub" data-i18n="sweets.sub">Hand-crafted in small batches, our sweets carry the warmth of pure ghee, jaggery, and slow-cooked love.</p>
+      </div>
+
+      <div class="cards-grid">
+        <article class="card">
+          <div class="card-img">
+            <img src="images/food/mysore-pak.jpg" alt="Mysore Pak" loading="lazy"/>
+          </div>
+          <div class="card-body">
+            <h3 data-i18n="sweets.mysore.name">Mysore Pak</h3>
+            <p data-i18n="sweets.mysore.desc">Melts in your mouth — pure ghee, gram flour, and palm sugar, cooked to golden perfection.</p>
+            <span class="price">₹ 480 / kg</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-img">
+            <img src="images/food/jalebi.jpg" alt="Jalebi" loading="lazy"/>
+          </div>
+          <div class="card-body">
+            <h3 data-i18n="sweets.jalebi.name">Crispy Jalebi</h3>
+            <p data-i18n="sweets.jalebi.desc">Golden spirals soaked in saffron syrup — crisp outside, soft within. A sunset on a plate.</p>
+            <span class="price">₹ 320 / kg</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-img">
+            <img src="images/food/laddu.jpg" alt="Motichoor Laddu" loading="lazy"/>
+          </div>
+          <div class="card-body">
+            <h3 data-i18n="sweets.laddu.name">Motichoor Laddu</h3>
+            <p data-i18n="sweets.laddu.desc">Tiny saffron pearls bound in syrup and ghee — celebration in every bite.</p>
+            <span class="price">₹ 420 / kg</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-img">
+            <img src="images/food/payasam.jpg" alt="Semiya Payasam" loading="lazy"/>
+          </div>
+          <div class="card-body">
+            <h3 data-i18n="sweets.payasam.name">Semiya Payasam</h3>
+            <p data-i18n="sweets.payasam.desc">Vermicelli simmered in milk with cardamom, cashews, and raisins — a festival favourite.</p>
+            <span class="price">₹ 180 / bowl</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-img">
+            <img src="images/food/badusha.jpg" alt="Badusha" loading="lazy"/>
+          </div>
+          <div class="card-body">
+            <h3 data-i18n="sweets.badusha.name">Badusha</h3>
+            <p data-i18n="sweets.badusha.desc">Flaky, syrup-glazed pastry rosettes — a wedding-day classic from our family kitchen.</p>
+            <span class="price">₹ 380 / kg</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-img">
+            <img src="images/food/kaju-katli.jpg" alt="Kaju Katli" loading="lazy"/>
+          </div>
+          <div class="card-body">
+            <h3 data-i18n="sweets.kaju.name">Kaju Katli</h3>
+            <p data-i18n="sweets.kaju.desc">Diamond-cut cashew fudge dusted with edible silver — pure, soft, unforgettable.</p>
+            <span class="price">₹ 720 / kg</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============= TASTE OF TRADITION ============= -->
+  <section class="section tradition-section" id="tradition">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker" data-i18n="trad.kicker">— Heritage on a Plate —</span>
+        <h2 data-i18n="trad.title">Taste of Tradition</h2>
+        <p class="section-sub" data-i18n="trad.sub">Time-honoured recipes from the heart of Tamil Nadu. Slow-cooked, deeply spiced, and served with stories.</p>
+      </div>
+
+      <div class="tradition-grid">
+
+        <article class="t-card t-large">
+          <img src="images/food/banana-leaf.jpg" alt="Banana Leaf Meals" loading="lazy"/>
+          <div class="t-overlay">
+            <h3 data-i18n="trad.banana.name">Banana Leaf Sappadu</h3>
+            <p data-i18n="trad.banana.desc">A grand spread of rice, sambar, rasam, kuzhambu, poriyal, and payasam — served the traditional way on fresh banana leaf.</p>
+            <span class="t-price">₹ 350</span>
+          </div>
+        </article>
+
+        <article class="t-card">
+          <img src="images/food/masala-dosa.jpg" alt="Masala Dosa" loading="lazy"/>
+          <div class="t-overlay">
+            <h3 data-i18n="trad.dosa.name">Crispy Masala Dosa</h3>
+            <p data-i18n="trad.dosa.desc">Fermented rice crepe, spiced potato filling, three chutneys.</p>
+            <span class="t-price">₹ 180</span>
+          </div>
+        </article>
+
+        <article class="t-card">
+          <img src="images/food/idli-sambar.jpg" alt="Idli Sambar" loading="lazy"/>
+          <div class="t-overlay">
+            <h3 data-i18n="trad.idli.name">Idli & Sambar</h3>
+            <p data-i18n="trad.idli.desc">Steamed rice cakes with lentil stew and coconut chutney.</p>
+            <span class="t-price">₹ 140</span>
+          </div>
+        </article>
+
+        <article class="t-card">
+          <img src="images/food/chettinad-chicken.jpg" alt="Chettinad Chicken" loading="lazy"/>
+          <div class="t-overlay">
+            <h3 data-i18n="trad.chicken.name">Chettinad Chicken</h3>
+            <p data-i18n="trad.chicken.desc">Roasted spices, curry leaves, fiery and aromatic.</p>
+            <span class="t-price">₹ 320</span>
+          </div>
+        </article>
+
+        <article class="t-card">
+          <img src="images/food/biryani.jpg" alt="Mutton Biryani" loading="lazy"/>
+          <div class="t-overlay">
+            <h3 data-i18n="trad.biryani.name">Seeraga Samba Biryani</h3>
+            <p data-i18n="trad.biryani.desc">Tiny aromatic rice, slow-cooked mutton, Chettinad spice.</p>
+            <span class="t-price">₹ 420</span>
+          </div>
+        </article>
+
+        <article class="t-card">
+          <img src="images/food/friedrice.jpg" alt="Fried Rice" loading="lazy"/>
+          <div class="t-overlay">
+            <h3>Fried Rice</h3>
+            <p>Flavorful rice stir-fried with vegetables and spices.</p>
+            <span class="t-price">₹ 110</span>
+          </div>
+        </article>
+
+
+        <article class="t-card t-wide">
+          <img src="images/food/filter-coffee.jpg" alt="Filter Coffee" loading="lazy"/>
+          <div class="t-overlay">
+            <h3 data-i18n="trad.coffee.name">Degree Filter Coffee</h3>
+            <p data-i18n="trad.coffee.desc">Freshly brewed decoction, frothy hot milk, in a brass tumbler-dabara.</p>
+            <span class="t-price">₹ 80</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============= GALLERY ============= -->
+  <section class="section gallery-section" id="gallery">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker" data-i18n="gallery.kicker">— A Glimpse Inside —</span>
+        <h2 data-i18n="gallery.title">Our Gallery</h2>
+        <p class="section-sub" data-i18n="gallery.sub">From sunlit dining halls to candle-lit balconies — every corner has a story to tell.</p>
+      </div>
+
+      <!-- Tilted polaroid-style mosaic, inspired by image 2 -->
+      <div class="gallery-mosaic">
+        <div class="gphoto p1"><img src="images/g5-dining-hall.png" alt="Main dining hall"/></div>
+        <div class="gphoto p2"><img src="images/g4-cooking.png" alt="Spice grinding"/></div>
+        <div class="gphoto p3"><img src="images/g2-sweets-counter.png" alt="Sweets counter"/></div>
+        <div class="gphoto p4"><img src="images/g3-terrace.png" alt="Terrace dining"/></div>
+        <div class="gphoto p5"><img src="images/g6-green-room.png" alt="Photo gallery wall"/></div>
+        <div class="gphoto p6"><img src="images/g9-lounge.png" alt="Rattan lounge"/></div>
+        <div class="gphoto p7"><img src="images/g1-tree-mural.png" alt="Tree mural dining"/></div>
+        <div class="gphoto p8"><img src="images/g7-entrance.png" alt="Restaurant entrance"/></div>
+        <div class="gphoto p9"><img src="images/g8-balcony.png" alt="Balcony seating"/></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============= CONTACT ============= -->
+  <section class="section contact-section" id="contact">
+    <div class="container contact-grid">
+      <div class="contact-info">
+        <span class="kicker" data-i18n="contact.kicker">— Visit Us —</span>
+        <h2 data-i18n="contact.title">Come Dine With Us</h2>
+        <p class="contact-lead" data-i18n="contact.lead">We'd love to host you. Drop in for a meal, ring us for a reservation, or send a note — we reply with the same warmth we cook with.</p>
+
+        <div class="contact-block">
+          <h4 data-i18n="contact.addrLabel">Address</h4>
+          <p>No. 24, Anna Salai,<br/>Chennai, Tamil Nadu — 600 002</p>
+        </div>
+        <div class="contact-block">
+          <h4 data-i18n="contact.hoursLabel">Hours</h4>
+          <p>Monday – Sunday<br/>11:00 AM – 11:00 PM</p>
+        </div>
+        <div class="contact-block">
+          <h4 data-i18n="contact.resLabel">Reservations</h4>
+          <p>+91 98400 12345<br/>hello@freshrestaurant.in</p>
+        </div>
+      </div>
+
+      <form class="contact-form" onsubmit="handleSubmit(event)">
+        <h3 data-i18n="contact.formTitle">Send a Message</h3>
+        <div class="form-row">
+          <input type="text" data-i18n-placeholder="contact.name" placeholder="Your Name" required />
+          <input type="email" data-i18n-placeholder="contact.email" placeholder="Your Email" required />
+        </div>
+        <input type="text" data-i18n-placeholder="contact.subject" placeholder="Subject" />
+        <textarea rows="5" data-i18n-placeholder="contact.message" placeholder="Tell us how we can help..." required></textarea>
+        <button type="submit" class="btn btn-primary" data-i18n="contact.send">Send Message</button>
+        <p class="form-note" id="formNote"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ============= FOOTER ============= -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="images/logo.png" alt="Fresh Restaurant"/>
+        <p>Good Food. Pure Taste.<br/>Cooked the traditional way, served with love.</p>
+      </div>
+      <div class="footer-col">
+        <h5 data-i18n="footer.explore">Explore</h5>
+        <a href="#home">Home</a>
+        <a href="#sweets">Sweets</a>
+        <a href="#tradition">Taste of Tradition</a>
+        <a href="#gallery">Gallery</a>
+      </div>
+      <div class="footer-col">
+        <h5 data-i18n="footer.contact">Contact</h5>
+        <p>No. 24, Anna Salai<br/>Chennai — 600 002</p>
+        <p>+91 98400 12345</p>
+      </div>
+      <div class="footer-col">
+        <h5 data-i18n="footer.follow">Follow</h5>
+        <a href="#">Instagram</a>
+        <a href="#">Facebook</a>
+        <a href="#">Zomato</a>
+        <a href="#">Swiggy</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Fresh Restaurant. All rights reserved. · Crafted with warmth.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
